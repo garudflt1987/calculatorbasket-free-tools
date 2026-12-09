@@ -1,6 +1,6 @@
 # CalculatorBasket – Free Online Calculators
 
-CalculatorBasket is a free collection of 30 online calculators available in English and Hindi, designed for students, homeowners, engineers, and everyday users.
+CalculatorBasket is a free collection of 38 online calculators available in English and Hindi, designed for students, homeowners, engineers, and everyday users.
 
 🌐 **Official Website:** https://calculatorbasket.com/
 
