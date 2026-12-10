@@ -41,6 +41,20 @@ Explore free calculators in Hindi: https://calculatorbasket.com/hi/
 - Multiple calculator categories
 - No registration required
 
+## JavaScript Calculator Examples
+
+Free standalone JavaScript examples for developers.
+
+- [Percentage Calculator](examples/percentage-calculator.js)
+
+Includes input validation and usage examples. No external dependencies required.
+
+Run locally using:
+
+`node examples/percentage-calculator.js`
+
+Try the [Online Percentage Calculator](https://calculatorbasket.com/percentage/).
+
 ## About This Repository
 
 This repository provides a directory of CalculatorBasket tools. Reusable calculator widgets and integration examples are planned for future releases.
