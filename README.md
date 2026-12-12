@@ -20,6 +20,7 @@ CalculatorBasket is a free collection of 38 online calculators available in Engl
 
 ### Land & Property
 - [Bigha to Square Feet Calculator](https://calculatorbasket.com/bigha-square-feet/)
+-  [Meter to Feet Calculator](examples/meter-to-feet-calculator.js)
 - [Gaj to Square Feet Calculator](https://calculatorbasket.com/gaj-square-feet/)
 - [Property Cost Calculator](https://calculatorbasket.com/property-cost/)
 
