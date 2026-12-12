@@ -55,6 +55,21 @@ Run locally using:
 `node examples/percentage-calculator.js`
 
 Try the [Online Percentage Calculator](https://calculatorbasket.com/percentage/).
+### Meter to Feet Conversion
+
+Convert meters to feet and feet to meters using reusable JavaScript functions with input validation.
+
+Run locally:
+
+```bash
+node examples/meter-to-feet-calculator.js
+```
+
+Example: 2 meters = 6.56168 feet.
+
+Try the free online calculator:
+- [Meter to Feet Calculator (English)](https://calculatorbasket.com/meter-to-feet/)
+- [मीटर से फीट कैलकुलेटर (Hindi)](https://calculatorbasket.com/hi/meter-to-feet/)
 
 ## About This Repository
 
